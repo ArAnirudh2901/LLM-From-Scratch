@@ -1,5 +1,16 @@
 # Handoff (2026-10-26): continue here with any agent / account
 
+## Current state (2026-11-28): read this first
+
+- Selected and deployed model: **v10-r15** (`runs/v10-r15-final/best.pt`, step 2,000, SHA-256
+  `9ec3886a9c15b14f7598d27ee2821197cf423d494645ab76863dc2e5444102f3`), live on https://kinthread.pages.dev since
+  2026-11-03 (website release `v10-r15`), replacing v10-r8p. The checkpoint is not tracked in git (local `runs/`, Google
+  Drive `MyDrive/kinthread/runs/v10-r15`); its browser export is tracked in Kinthread `vendor/kinship/v10-model/`.
+- r15 = r13 + `data/hard_v1.jsonl.gz` + `data/teach_sg3.jsonl.gz` (x4), twins on. Dev 74.5% fair / 78.2% verified;
+  locked test (scored once) 69.2% fair / 73.3% verified; consistency 0.99; gauntlet 0.950. Below the 85% target; the dev
+  gain over r8p is not significant (p = 0.57).
+- The sections below are history (r8p selection, r9p-r14 experiments). The dated log in `AGENTS.md` is authoritative.
+
 Read in order: this file -> `2_Training_Tiny_LLM/JOURNEY.md` (story, intuition, results, lessons) -> `AGENTS.md`
 (handbook + full log) -> `~/Web_Dev/kinthread/MODEL_UPGRADE_PLAN.md` (website). Claude memory (if on this Mac):
 `~/.claude/projects/-Users-anirudharavalli-Generative-AI-LLM-from-Scratch/memory/` (MEMORY.md index). On another machine
